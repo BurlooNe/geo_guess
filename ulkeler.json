@@ -1,0 +1,37 @@
+{
+ "ulkeler": [
+  "Australia",
+  "Brazil",
+  "Canada",
+  "Finland",
+  "France",
+  "Italy",
+  "Japan",
+  "Mexico",
+  "Poland",
+  "Russia",
+  "South Africa",
+  "Spain",
+  "Thailand",
+  "United Kingdom",
+  "United States"
+ ],
+ "boyut": 128,
+ "sayim": {
+  "Australia": 600,
+  "Brazil": 600,
+  "Canada": 600,
+  "Finland": 600,
+  "France": 600,
+  "Italy": 600,
+  "Japan": 600,
+  "Mexico": 600,
+  "Poland": 600,
+  "Russia": 600,
+  "South Africa": 600,
+  "Spain": 600,
+  "Thailand": 600,
+  "United Kingdom": 600,
+  "United States": 600
+ }
+}

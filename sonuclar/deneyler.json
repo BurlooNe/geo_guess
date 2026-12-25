@@ -1,0 +1,178 @@
+[
+  {
+    "deney": "Katman sayisi",
+    "ayar": "katman_sayisi",
+    "deger": 2,
+    "dogrulama": 0.3015,
+    "test_dogruluk": 0.3059,
+    "test_ilk3": 0.5889,
+    "test_auc": 0.8076,
+    "parametre": 86255,
+    "sure": 319.5
+  },
+  {
+    "deney": "Katman sayisi",
+    "ayar": "katman_sayisi",
+    "deger": 3,
+    "dogrulama": 0.3304,
+    "test_dogruluk": 0.3281,
+    "test_ilk3": 0.6193,
+    "test_auc": 0.8254,
+    "parametre": 324335,
+    "sure": 452.5
+  },
+  {
+    "deney": "Katman sayisi",
+    "ayar": "katman_sayisi",
+    "deger": 4,
+    "dogrulama": 0.317,
+    "test_dogruluk": 0.3237,
+    "test_ilk3": 0.6289,
+    "test_auc": 0.829,
+    "parametre": 1242863,
+    "sure": 552.7
+  },
+  {
+    "deney": "Katman sayisi",
+    "ayar": "katman_sayisi",
+    "deger": 5,
+    "dogrulama": 0.3489,
+    "test_dogruluk": 0.3437,
+    "test_ilk3": 0.6504,
+    "test_auc": 0.8354,
+    "parametre": 4849391,
+    "sure": 583.2
+  },
+  {
+    "deney": "Optimizer",
+    "ayar": "optimizer_adi",
+    "deger": "adam",
+    "dogrulama": 0.3593,
+    "test_dogruluk": 0.3593,
+    "test_ilk3": 0.6704,
+    "test_auc": 0.8435,
+    "parametre": 1242863,
+    "sure": 513.2
+  },
+  {
+    "deney": "Optimizer",
+    "ayar": "optimizer_adi",
+    "deger": "sgd",
+    "dogrulama": 0.2896,
+    "test_dogruluk": 0.2926,
+    "test_ilk3": 0.5667,
+    "test_auc": 0.7976,
+    "parametre": 1242863,
+    "sure": 553.0
+  },
+  {
+    "deney": "Optimizer",
+    "ayar": "optimizer_adi",
+    "deger": "rmsprop",
+    "dogrulama": 0.2881,
+    "test_dogruluk": 0.2889,
+    "test_ilk3": 0.5644,
+    "test_auc": 0.7999,
+    "parametre": 1242863,
+    "sure": 560.9
+  },
+  {
+    "deney": "Dropout",
+    "ayar": "dropout",
+    "deger": 0.0,
+    "dogrulama": 0.3748,
+    "test_dogruluk": 0.3778,
+    "test_ilk3": 0.6785,
+    "test_auc": 0.8537,
+    "parametre": 1242863,
+    "sure": 608.1
+  },
+  {
+    "deney": "Dropout",
+    "ayar": "dropout",
+    "deger": 0.3,
+    "dogrulama": 0.3378,
+    "test_dogruluk": 0.3289,
+    "test_ilk3": 0.6215,
+    "test_auc": 0.831,
+    "parametre": 1242863,
+    "sure": 582.6
+  },
+  {
+    "deney": "Dropout",
+    "ayar": "dropout",
+    "deger": 0.5,
+    "dogrulama": 0.3185,
+    "test_dogruluk": 0.3378,
+    "test_ilk3": 0.6111,
+    "test_auc": 0.8253,
+    "parametre": 1242863,
+    "sure": 603.5
+  },
+  {
+    "deney": "Taban kanal",
+    "ayar": "taban_kanal",
+    "deger": 16,
+    "dogrulama": 0.3,
+    "test_dogruluk": 0.2874,
+    "test_ilk3": 0.5719,
+    "test_auc": 0.7945,
+    "parametre": 330879,
+    "sure": 247.0
+  },
+  {
+    "deney": "Taban kanal",
+    "ayar": "taban_kanal",
+    "deger": 32,
+    "dogrulama": 0.3519,
+    "test_dogruluk": 0.3415,
+    "test_ilk3": 0.6393,
+    "test_auc": 0.8403,
+    "parametre": 1242863,
+    "sure": 598.1
+  },
+  {
+    "deney": "Taban kanal",
+    "ayar": "taban_kanal",
+    "deger": 64,
+    "dogrulama": 0.377,
+    "test_dogruluk": 0.3793,
+    "test_ilk3": 0.6748,
+    "test_auc": 0.8539,
+    "parametre": 4822479,
+    "sure": 1937.1
+  },
+  {
+    "deney": "Ogrenme hizi",
+    "ayar": "ogrenme_hizi",
+    "deger": 0.01,
+    "dogrulama": 0.1696,
+    "test_dogruluk": 0.1563,
+    "test_ilk3": 0.3889,
+    "test_auc": 0.6768,
+    "parametre": 1242863,
+    "sure": 458.5
+  },
+  {
+    "deney": "Ogrenme hizi",
+    "ayar": "ogrenme_hizi",
+    "deger": 0.001,
+    "dogrulama": 0.3415,
+    "test_dogruluk": 0.3281,
+    "test_ilk3": 0.6407,
+    "test_auc": 0.8326,
+    "parametre": 1242863,
+    "sure": 401.6
+  },
+  {
+    "deney": "Ogrenme hizi",
+    "ayar": "ogrenme_hizi",
+    "deger": 0.0001,
+    "dogrulama": 0.3756,
+    "test_dogruluk": 0.3756,
+    "test_ilk3": 0.66,
+    "test_auc": 0.849,
+    "parametre": 1242863,
+    "sure": 399.8
+  }
+]

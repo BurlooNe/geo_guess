@@ -1,0 +1,18 @@
+MODEL DOGRULUKLARI VE %95 GUVEN ARALIKLARI (Wilson)
+--------------------------------------------------------------
+cnn_final      595/1350 = % 44.1   %95 GA [%41.4, %46.7]
+cnn            550/1350 = % 40.7   %95 GA [%38.1, %43.4]
+hazir_ince     714/1350 = % 52.9   %95 GA [%50.2, %55.5]
+hazir          381/1350 = % 28.2   %95 GA [%25.9, %30.7]
+
+ESLESMIS KARSILASTIRMA (McNemar testi)
+--------------------------------------------------------------
+karsilastirma                   b    c         p  sonuc
+cnn_final vs cnn              188  143    0.0156  ANLAMLI (p<0.05)
+cnn_final vs hazir_ince       149  268    0.0000  ANLAMLI (p<0.05)
+cnn_final vs hazir            358  144    0.0000  ANLAMLI (p<0.05)
+cnn vs hazir_ince             154  318    0.0000  ANLAMLI (p<0.05)
+cnn vs hazir                  327  158    0.0000  ANLAMLI (p<0.05)
+hazir_ince vs hazir           426   93    0.0000  ANLAMLI (p<0.05)
+
+b = yalnizca birinci model dogru, c = yalnizca ikinci model dogru
